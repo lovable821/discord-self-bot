@@ -39,12 +39,12 @@ A Discord selfbot for automating Mudae interactions. Got fed up with friends tak
 ### Building
 
 ```bash
-git clone https://github.com/yourusername/mudae-selfbot.git
-cd mudae-selfbot
+git clone https://github.com/OliverNyx/Discord-Self-Bot.git
+cd Discord-Self-Bot
 cargo build --release
 ```
 
-The binary will be in `target/release/mudae-selfbot.exe` (Windows) or `target/release/mudae-selfbot` (Linux/macOS).
+The binary will be in `target/release/Discord-Self-Bot.exe` (Windows) or `target/release/Discord-Self-Bot` (Linux/macOS).
 
 ## Usage
 
@@ -55,7 +55,7 @@ Run the bot without any arguments to launch the setup wizard:
 ```bash
 cargo run
 # or
-./target/release/mudae-selfbot
+./target/release/Discord-Self-Bot
 ```
 
 The setup wizard will guide you through:
@@ -108,7 +108,7 @@ The wishlist is stored as a JSON file. Create a `wishlist.json` file in the proj
 ## Project Structure
 
 ```
-mudae-selfbot/
+Discord-Self-Bot/
 ├── src/
 │   ├── main.rs          # Entry point
 │   ├── client.rs        # Discord client wrapper
